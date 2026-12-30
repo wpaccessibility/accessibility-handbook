@@ -110,7 +110,7 @@ The success criterion [2.5.3 Label in Name](https://www.w3.org/WAI/WCAG22/quickr
 
 So, no, this construction is not a violation. The visible name is in the alt text or in the aria-label, which becomes the accessible name of the link. Adding extra context to the link is common practice.
 
-Compare this with the notorious "Read more" link. A common pattern is to use the [screen-reader-texthttps://developer.wordpress.org/accessibility/topics/code/screen-reader-text/) CSS class (or equivalent) with extra text to make the link text meaningful:
+Compare this with the notorious "Read more" link. A common pattern is to use the [screen-reader-text](https://developer.wordpress.org/accessibility/topics/code/screen-reader-text/) CSS class (or equivalent) with extra text to make the link text meaningful:
 
 ```html
 <a href="your-page">

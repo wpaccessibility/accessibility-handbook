@@ -3,7 +3,7 @@
 The screen-reader-text CSS class in WordPress is used:
 
 - to hide text visually that is primarily needed for screen reader users.
-- for [skip linkshttps://developer.wordpress.org/accessibility/topics/code/components/skip-links/) to ensure keyboard navigation visibility when the link gets focus.
+- for [skip links](https://developer.wordpress.org/accessibility/topics/code/components/skip-links/) to ensure keyboard navigation visibility when the link gets focus.
 
 The CSS class screen-reader-text is a [WordPress Generated Class](https://developer.wordpress.org/advanced-administration/wordpress/css/#wordpress-generated-classes). Each theme should have these styles in its CSS.
 
@@ -130,7 +130,7 @@ get_the_title()
 
 - [Screen reader text supported](https://developer.wordpress.org/accessibility/accessibility-ready/theme-guidelines/screen-reader-text/) in the Theme guidelines for the WordPress accessibility-ready program.
 - [Screen reader testing](https://developer.wordpress.org/accessibility/testing/screen-readers/) in Test for accessibility.
-- [Skip linkshttps://developer.wordpress.org/accessibility/topics/code/components/skip-links/) in Standards and best practice, Frontend code, Components.
+- [Skip links](https://developer.wordpress.org/accessibility/topics/code/components/skip-links/) in Standards and best practice, Frontend code, Components.
 
 
 ### Other resources

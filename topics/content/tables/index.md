@@ -99,7 +99,7 @@ See the [Table block documentation](https://wordpress.org/documentation/article/
 
 ### Related pages in this documentation
 
-- [Tables in frontend developmenthttps://developer.wordpress.org/accessibility/topics/code/tables/) in Frontend code.
+- [Tables in frontend development](https://developer.wordpress.org/accessibility/topics/code/tables/) in Frontend code.
 - [Semantic HTML](https://developer.wordpress.org/accessibility/topics/code/semantics/) in Frontend code.
 
 ### Other resources

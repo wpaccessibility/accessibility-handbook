@@ -44,7 +44,7 @@ Most HTML elements have specific meanings:
 - Buttons (`<button>`) and links(`<a href="link">`) add interactions on a page.
 - Use lists (`<ul>` and `<ol>`) to group and order content and tables (`<table>`) for tabular data.
 
-In the section [Frontend codehttps://developer.wordpress.org/accessibility/topics/code/) you can find information about how to use these HTML elements in an accessible way. 
+In the section [Frontend code](https://developer.wordpress.org/accessibility/topics/code/) you can find information about how to use these HTML elements in an accessible way. 
 
 Work in layers:
 - Semantic HTML is the base.

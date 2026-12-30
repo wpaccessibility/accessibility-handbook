@@ -1,4 +1,4 @@
-# About the accessibility-ready program dgfdfgdfg
+# About the accessibility-ready program
 
 The WordPress theme directory lets you filter themes by the accessibility-ready topic, which marks themes that have been manually reviewed against a set of minimum accessibility requirements. Theme developers can add this tag to their theme to indicate the theme meets these requirements.
 
@@ -14,7 +14,7 @@ Accessibility-ready themes have been manually reviewed for the [accessibility-re
 </p>
 </div>
 
-Find more information about the benefits of accessibility-ready themes and how to find them on [Accessibility-ready WordPress themeshttps://developer.wordpress.org/accessibility/accessibility-ready/themes/).
+Find more information about the benefits of accessibility-ready themes and how to find them on [Accessibility-ready WordPress themes](https://developer.wordpress.org/accessibility/accessibility-ready/themes/).
 
 ## For theme developers
 
